@@ -1,0 +1,64 @@
+USE [SWITCH]
+GO
+
+/****** Object:  Table [dbo].[BILLING_DETAILS]    Script Date: 24/01/2026 12:20:11 pm ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[BILLING_DETAILS](
+	[ID] [bigint] IDENTITY(1,1) NOT NULL,
+	[ACCOUNTNO] [bigint] NULL,
+	[DATEINSTALLED] [datetime] NULL,
+	[FULLNAME] [varchar](500) NULL,
+	[CONTACTNUMBER] [varchar](50) NULL,
+	[EMAIL_ADDRESS] [varchar](200) NULL,
+	[ADDRESS] [varchar](1000) NULL,
+	[LOCATION] [varchar](1000) NULL,
+	[PLAN] [varchar](200) NULL,
+	[PROVIDER] [varchar](100) NULL,
+	[ACCOUNTBALANCE] [decimal](8, 2) NULL,
+	[BALANCEUPDATEDATE] [datetime] NULL,
+	[USERNAME] [varchar](200) NULL,
+	[CONNECTIONTYPE] [varchar](200) NULL,
+	[ROUTER/MODEMSN] [varchar](200) NULL,
+	[IP] [varchar](50) NULL,
+	[LCP] [varchar](200) NULL,
+	[NAP] [varchar](100) NULL,
+	[PORT] [varchar](50) NULL,
+	[VLAN] [varchar](50) NULL,
+	[LCPNAP] [varchar](100) NULL,
+	[STATUS] [varchar](50) NULL,
+	[GROUP] [varchar](100) NULL,
+	[SPLYNX_ID] [bigint] NULL,
+	[MIKROTIK_ID] [bigint] NULL,
+	[MODIFIEDBY] [varchar](500) NULL,
+	[MODIFIEDDATE] [datetime] NULL,
+	[USEREMAIL] [varchar](200) NULL,
+	[BILLINGDAY] [int] NULL,
+	[BILLINGSTATUS] [varchar](50) NULL,
+	[DELIVERYSTATUS] [varchar](50) NULL,
+	[ROUTERMODEL] [varchar](100) NULL,
+	[BARANGAY] [varchar](300) NULL,
+	[CITY] [varchar](300) NULL,
+	[REGION] [varchar](300) NULL,
+	[LCPNAPPORT] [varchar](100) NULL,
+	[USAGETYPE] [varchar](100) NULL,
+	[RENTER] [varchar](200) NULL,
+	[ATTACHMENT1] [varchar](1000) NULL,
+	[ATTACHMENT2] [varchar](1000) NULL,
+	[ATTACHMENT3] [varchar](1000) NULL,
+	[REFERREDBY] [varchar](200) NULL,
+	[SECONDCONTACTNUMBER] [varchar](50) NULL,
+	[ADDRESSCOORDINATES] [varchar](200) NULL,
+	[REFERRERSACCOUNTNUMBER] [varchar](100) NULL,
+ CONSTRAINT [PK_BILLING DETAILS] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+
+
