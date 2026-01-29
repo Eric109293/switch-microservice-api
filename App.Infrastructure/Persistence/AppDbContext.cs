@@ -1,6 +1,7 @@
 using App.Domain.Customers;
 using App.Domain.Products;
 using Microsoft.EntityFrameworkCore;
+using AppEntity = App.Domain.Applications.Application;
 
 namespace App.Infrastructure.Persistence;
 
@@ -12,6 +13,7 @@ public class AppDbContext : DbContext
 
     public DbSet<Customer> Customers { get; set; } = null!;
     public DbSet<Product> Products { get; set; } = null!;
+    public DbSet<AppEntity> Applications { get; set; } = null!;
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

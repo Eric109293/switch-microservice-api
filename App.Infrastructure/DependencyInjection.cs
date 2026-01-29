@@ -17,6 +17,8 @@ public static class DependencyInjection
     {
         services.AddPersistence(configuration);
         services.AddSingleton<IDateTimeProvider, DateTimeProvider>();
+        services.AddScoped<ICurrentUserService, CurrentUserService>();
+        services.AddHttpContextAccessor();
 
         return services;
     }
@@ -35,6 +37,7 @@ public static class DependencyInjection
 
         services.AddScoped<ICustomerRepository, CustomerRepository>();
         services.AddScoped<IProductRepository, ProductRepository>();
+        services.AddScoped<IApplicationRepository, ApplicationRepository>();
         services.AddScoped<DbContextInitializer>();
 
         return services;
