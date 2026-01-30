@@ -38,6 +38,7 @@ public static class DependencyInjection
         services.AddScoped<ICustomerRepository, CustomerRepository>();
         services.AddScoped<IProductRepository, ProductRepository>();
         services.AddScoped<IApplicationRepository, ApplicationRepository>();
+        services.AddScoped<IBillingDetailsRepository, BillingDetailsRepository>();
         services.AddScoped<DbContextInitializer>();
 
         return services;
