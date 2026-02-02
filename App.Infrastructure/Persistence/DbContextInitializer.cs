@@ -76,45 +76,6 @@ public class DbContextInitializer
     private async Task TrySeedAsync()
     {
         // Seed initial data if needed
-        if (!await _context.Products.AnyAsync().ConfigureAwait(false))
-        {
-            var product1 = Domain.Products.Product.Create("Personal Loan", 5.5f);
-            var product2 = Domain.Products.Product.Create("Home Loan", 3.5f);
-            var product3 = Domain.Products.Product.Create("Car Loan", 4.5f);
-
-            _context.Products.Add(product1);
-            _context.Products.Add(product2);
-            _context.Products.Add(product3);
-
-            await _context.SaveChangesAsync().ConfigureAwait(false);
-        }
-
-        if (!await _context.Customers.AnyAsync().ConfigureAwait(false))
-        {
-            var customer1 = Domain.Customers.Customer.Create(
-                "Long Term",
-                "Mr.",
-                "John",
-                "Doe",
-                new DateTime(1990, 1, 1),
-                "1234567890",
-                "john.doe@example.com",
-                50000m);
-
-            var customer2 = Domain.Customers.Customer.Create(
-                "Short Term",
-                "Ms.",
-                "Jane",
-                "Smith",
-                new DateTime(1985, 5, 15),
-                "0987654321",
-                "jane.smith@example.com",
-                75000m);
-
-            _context.Customers.Add(customer1);
-            _context.Customers.Add(customer2);
-
-            await _context.SaveChangesAsync().ConfigureAwait(false);
-        }
+        await Task.CompletedTask;
     }
 }
